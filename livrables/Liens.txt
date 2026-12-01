@@ -1,0 +1,22 @@
+LivresGourmands.net — Liens de remise (Étape 3)
+================================================
+
+Équipe : Abdelhakim Haoui · Mohammed Amine El Marzouki
+Cours : 420-WA6-AG · Automne 2026
+
+1) Figma — maquettes / wireframes (42 écrans desktop + mobile)
+https://www.figma.com/design/nDpTL4OngsUY3hvtL7VznV
+
+2) Adobe XD
+
+
+3) GitHub (frontend + backend + SQL)
+https://github.com/hakimhaoui/TP2-Programmation-Web-Avancee
+
+4) Vidéo de démonstration — TERMINÉE
+Fichier : LivresGourmands_Etape3_Demonstration.mp4
+(~4 min 26 s, 1080p, sous-titres français incrustés)
+
+5) Dossier de conception PDF
+Fichier : Dossier-conception.pdf
+(17 pages, version sobre, captures Playwright)
